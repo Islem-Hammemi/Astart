@@ -1,9 +1,9 @@
 # TP7 — Algorithme A\*
 
-**Module :** Fondements de l'IA — GLSI 2 — Semestre 4 — 2025/2026
+**Module :** Fondements de l'IA — GLSI 2 — Semestre 2 — 2025/2026
 **Enseignant :** M. Mohamed Lassoued
-**Auteur :** [Prénom NOM] — Groupe [N°]
-**Langage :** Java (sans dépendance externe)
+**Auteur :** Hammami Islem — Groupe 2
+**Langage :** Java
 
 ---
 
@@ -73,6 +73,4 @@ le rapport.
 - Les entrées obsolètes dans la file (lorsqu'un meilleur `g` est trouvé)
   sont ignorées via une vérification d'identité avec `openMap`.
 
-## Lien rapport
 
-Le rapport d'analyse (3-4 pages, format PDF) accompagne ce dépôt.
